@@ -295,10 +295,10 @@ a.card:hover { border-color:#c188ae; box-shadow:0 5px 16px #46203912; }
     <section class="section" aria-labelledby="products-title">
       <h2 id="products-title">Outros sistemas Stillos</h2>
       <div class="cards">
-        <article class="card">
-          <div class="card-top"><span class="card-mark" aria-hidden="true">&#9635;</span><span class="status">Em breve</span></div>
+        <a class="card" href="https://estoque.stillos.com.br/site/">
+          <div class="card-top"><span class="card-mark" aria-hidden="true">&#9635;</span><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
           <h3>Stillos Estoque</h3><p>Controle de estoque.</p>
-        </article>
+        </a>
         <article class="card">
           <div class="card-top"><span class="card-mark" aria-hidden="true">&#9707;</span><span class="status">Link a definir</span></div>
           <h3>Stillos GradFlow Studio</h3><p>Diagrama&ccedil;&atilde;o de &aacute;lbuns de formatura.</p>
