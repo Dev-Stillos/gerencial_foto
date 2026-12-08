@@ -243,7 +243,7 @@ a.card:hover { border-color:#c188ae; box-shadow:0 5px 16px #46203912; }
   <div class="wrap">
     <div class="brand"><img src="images/logoparafundopreto.png" alt="Stillos"><span>Portal Stillos</span></div>
     <nav aria-label="Navega&ccedil;&atilde;o do portal">
-      <a href="#sistemas">Sistemas</a><a href="https://suporte.stillos.net/">Suporte</a>
+      <a href="#sistemas">Sistemas</a><a href="https://suporte.stillos.com.br/">Suporte</a>
     </nav>
   </div>
 </header>
@@ -282,7 +282,7 @@ a.card:hover { border-color:#c188ae; box-shadow:0 5px 16px #46203912; }
           <div class="card-top"><span class="card-mark" aria-hidden="true">&#9636;</span><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
           <h3>Loja Stillos</h3><p>Lance pedidos e acompanhe suas vendas.</p>
         </a>
-        <a class="card" href="https://suporte.stillos.net/">
+        <a class="card" href="https://suporte.stillos.com.br/">
           <div class="card-top"><span class="card-mark" aria-hidden="true">?</span><span class="card-arrow" aria-hidden="true">&nearr;</span></div>
           <h3>Suporte Stillos</h3><p>Abra chamados e acompanhe os atendimentos.</p>
         </a>
@@ -311,6 +311,6 @@ a.card:hover { border-color:#c188ae; box-shadow:0 5px 16px #46203912; }
     </section>
   </div>
 </main>
-<footer class="footer"><div class="wrap"><span>&copy; <%=Year(Date())%> Grupo Stillos</span><a href="https://suporte.stillos.net/">Precisa de ajuda?</a></div></footer>
+<footer class="footer"><div class="wrap"><span>&copy; <%=Year(Date())%> Grupo Stillos</span><a href="https://suporte.stillos.com.br/">Precisa de ajuda?</a></div></footer>
 </body>
 </html>
